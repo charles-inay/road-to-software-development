@@ -10,6 +10,8 @@ namespace RoadToSoftwareDevelopmenet
     {
         static void Main(string[] args)
         {
+            Console.WriteLine("First day to become a software developer");
+            Console.WriteLine("Become a software developer and/or build meaningful project before turning 25");
         }
     }
 }
